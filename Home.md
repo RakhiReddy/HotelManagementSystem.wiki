@@ -1,0 +1,2 @@
+![1.jpg](file:///media/rakhi/New%20Volume/Course%20page/6th%20Sem/SE%20Lab/hotel/1.jpg)
+Welcome to the HotelManagementSystem wiki!
